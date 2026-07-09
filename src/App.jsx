@@ -1,6 +1,6 @@
 import NavBar from "./components/NavBar"
 import Experience from "./sections/Experience"
-import Hero from "./sections/hero"
+import Hero from "./sections/Hero"
 import ShowcaseSection from "./sections/ShowcaseSection"
 import Skills from "./sections/Skills"
 import Testimonials from "./sections/Testimonials"
